@@ -1,2 +1,5 @@
 # gqlabs-legal
-Políticas de privacidad de las apps de GQLabs
+
+Políticas de privacidad de las apps de GQLabs, publicadas con GitHub Pages.
+
+- LoVi: https://gabrielquintanilla.github.io/gqlabs-legal/lovi/privacidad.html
